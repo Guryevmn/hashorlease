@@ -117,8 +117,8 @@ Why not Telegraph for hashprice and power? On the devnode, `MINING_HASHPRICE_VER
 ## 3. Try a new input
 
 **In the app:** Places → **+ Add place**.
-- Grid node: pick a zone chip (e.g. *France*), name "Paris Test", Mining power `500` PH/s, Power draw `10` MW, Efficiency `20` J/TH → **Add place**. You land on the new place with a call, the three options and receipts.
-- My tariff: switch to *My tariff*, rate `0.05` $/kWh, `1` PH/s, `0.03` MW, `30` J/TH. The power price then shows "Your input" instead of a receipt.
+- Grid node (demo): pick the *Houston* chip (ERCOT HB_HOUSTON), name "Houston Test", Mining power `500` PH/s, Power draw `10` MW, Efficiency `20` J/TH → **Add place**. You land on the new place with a call (demo data: *Mine*), the three options and receipts. European zones such as France are available in live mode only (see the API call below).
+- My tariff: switch to *My tariff*, rate `0.08` $/kWh, `1` PH/s, `0.03` MW, `30` J/TH, lease off. With demo hashprice $38.5/PH/day the call is *Switch off* (mining −$26.53/MWh vs 0). The power price shows "Your input" instead of a receipt.
 - Change any number later: place → **Edit site**. Delete: **⋯ Menu → Delete**.
 
 **Through the API** (live mode, the same validation as the form):

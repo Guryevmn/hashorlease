@@ -72,7 +72,7 @@ What we would learn first from the 3–5 operator conversations planned in B8: w
 > - **Prerequisites:** Node.js 22.18+. No wallet is needed for demo mode.
 > - **Run:** `npm install` → `npm run build && npm start` → http://localhost:3000 (demo mode, yellow "Demo data" strip). Agent, one cycle: `npm run agent -- --mode=mock --once`.
 > - **Configuration for live mode (testnet):** `node scripts/create-wallet.mjs` creates a throwaway key in `.env` → fund the printed address with a little Sepolia ETH and test USDC → optionally deposit test USDC into Telegraph escrow (`docs/JUDGE.md` §2; `TELEGRAPH_PAY_RAIL=auto` pays from the deposit first and falls back to x402) → set `NEXT_PUBLIC_DATA_MODE=live` and `DAILY_SPEND_LIMIT_USD=0.50`.
-> - **Sample request:** Places → Add place → France, 500 PH/s, 10 MW, 20 J/TH. Or `POST /api/live/sites` (curl in `docs/JUDGE.md` §3).
+> - **Sample request:** Places → Add place → Houston chip, 500 PH/s, 10 MW, 20 J/TH (demo call: Mine); or My tariff 0.08 $/kWh, 1 PH/s, 0.03 MW, 30 J/TH (demo call: Switch off). Or `POST /api/live/sites` (curl in `docs/JUDGE.md` §3).
 > - **Expected result:** a call for the new site — Mine, Lease to AI or Switch off — with three options in $/MWh and a source under each input.
 > - **Network:** Telegraph devnode + Ethereum Sepolia, test USDC. Nothing runs on mainnet.
 > - **Costs and limits:** $0.01 test USDC per Telegraph request, about $0.24/day for the hourly agent. Daily limit `DAILY_SPEND_LIMIT_USD` (default $0.50), hard cap $0.02 per payment, test USDC only.
