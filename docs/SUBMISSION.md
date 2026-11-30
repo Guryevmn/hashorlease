@@ -104,7 +104,7 @@ Clone the repo, `npm install`, `npm run build && npm start` — it opens in demo
 > - **Prerequisites:** Node.js 22.18+. No wallet needed for demo mode.
 > - **Run:** `npm install` → `npm run build && npm start` → http://localhost:3000 (demo mode, yellow "Demo data" strip). Agent once: `npm run agent -- --mode=mock --once`.
 > - **Live mode (testnet):** `node scripts/create-wallet.mjs` → fund the address with Sepolia ETH and test USDC → `.env`: `NEXT_PUBLIC_DATA_MODE=live`, `DAILY_SPEND_LIMIT_USD=0.50`.
-> - **Sample request:** Add place → France, 500 PH/s, 10 MW, 20 J/TH; or `POST /api/live/sites` (curl in `docs/JUDGE.md` §3). **Expected result:** a call with three options in $/MWh and a receipt under each input.
+> - **Sample request:** Add place → Houston chip, 500 PH/s, 10 MW, 20 J/TH (demo call: Mine); or My tariff 0.08 $/kWh, 1 PH/s, 0.03 MW, 30 J/TH (demo call: Switch off); or `POST /api/live/sites` (curl in `docs/JUDGE.md` §3). **Expected result:** a call with three options in $/MWh and a receipt under each input.
 > - **Network:** Telegraph devnode + Ethereum Sepolia, test USDC.
 > - **Costs and limits:** $0.01 test USDC per Telegraph request, about $0.24/day for the hourly agent; daily limit `DAILY_SPEND_LIMIT_USD` (default $0.50), $0.02 cap per payment.
 > - **Failure cases without spending:** `DAILY_SPEND_LIMIT_USD=0 npm run agent -- --mode=live --once --fresh` (limit), unreachable Telegraph, provider down, invalid input — `docs/JUDGE.md` §5.
